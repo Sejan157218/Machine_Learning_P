@@ -1,0 +1,55 @@
+# ====================================================================
+# Jupyter Notebooks & Lab
+# ====================================================================
+.ipynb_checkpoints/
+.virtual_documents/
+*/.ipynb_checkpoints/*
+divio-scroll-position-*.json
+
+# ====================================================================
+# Anaconda & Python Virtual Environments
+# ====================================================================
+# Anaconda project files
+anaconda_projects/
+.anaconda/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-env/
+
+# Pipenv and Poetry environments
+.pipenv/
+Pipfile.lock
+poetry.lock
+
+# ====================================================================
+# Python Bytecode & Cache (Crucial for ML folders)
+# ====================================================================
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# ====================================================================
+# Data, Models, and Heavy Files (Do not commit to Git)
+# ====================================================================
+# Un-comment the lines below if you store data/models locally
+# data/
+# models/
+# *.csv
+# *.json
+# *.h5
+# *.pkl
+
+# ====================================================================
+# System & IDE Files
+# ====================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
